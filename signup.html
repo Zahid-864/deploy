@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up Page</title>
+    <!-- CSS file ko link karne ke liye -->
+    <link rel="stylesheet" href="signup.css" />
+  </head>
+  <body>
+    <div class="signup-container">
+      <h2>Create Account</h2>
+      <p>Naya account banane ke liye details bharein</p>
+
+      <form action="#" method="POST">
+        <div class="input-group">
+          <label for="fullname">Full Name</label>
+          <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            placeholder="Apna poora naam likhein"
+            required
+          />
+        </div>
+
+        <div class="input-group">
+          <label for="email">Email Address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Apna email likhein"
+            required
+          />
+        </div>
+
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Naya password banayein"
+            required
+          />
+        </div>
+
+        <div class="input-group">
+          <label for="confirm-password">Confirm Password</label>
+          <input
+            type="password"
+            id="confirm-password"
+            name="confirm-password"
+            placeholder="Password dobara likhein"
+            required
+          />
+        </div>
+
+        <div class="terms">
+          <label>
+            <input type="checkbox" name="terms" required /> Main
+            <a href="#">Terms & Conditions</a> se sehmat hoon
+          </label>
+        </div>
+
+        <button type="submit" class="signup-btn">Sign Up</button>
+      </form>
+
+      <div class="login-link">
+        Pehle se account hai? <a href="index.html">Login karein</a>
+      </div>
+    </div>
+  </body>
+</html>
